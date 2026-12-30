@@ -17,6 +17,7 @@
 }
 @media screen and (prefers-color-scheme: dark) {
   :root { --bg: #14161a; --ink: #ececec; --muted: #a9adb5; --rule: #33373e; --accent: #7fb0ff; }
+  .h3, .dt { font-weight: 600; }
 }
 
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
@@ -61,14 +62,17 @@ svg text { font-size: 17px; font-weight: 600; fill: var(--ink); }
 
 .name {
   margin: 0;
-  font-size: 36px;
+  font-size: 38px;
   line-height: 1.15;
   font-weight: 500;
+  font-stretch: 104%;
   letter-spacing: -0.015em;
 }
 
 .p {
   margin: 16px 0 0;
+  max-width: 64ch;
+  line-height: 1.55;
   text-wrap: pretty;
 }
 
@@ -115,7 +119,7 @@ svg text { font-size: 17px; font-weight: 600; fill: var(--ink); }
 }
 
 .fig { flex: 0 0 190px; margin: 4px 0 0; }
-.fig figcaption { margin-top: 5px; font-size: 13px; line-height: 1.35; color: var(--muted); }
+.fig figcaption { margin-top: 5px; font-size: 13px; line-height: 1.35; font-stretch: 96%; letter-spacing: 0.005em; color: var(--muted); }
 
 .thumb {
   width: 190px;
@@ -140,11 +144,15 @@ svg text { font-size: 17px; font-weight: 600; fill: var(--ink); }
 .meta {
   margin: 1px 0 0;
   font-size: 15px;
+  font-stretch: 96%;
+  font-variant-numeric: tabular-nums;
   color: var(--muted);
 }
 
 .desc {
   margin: 8px 0 0;
+  max-width: 64ch;
+  line-height: 1.55;
   text-wrap: pretty;
 }
 
@@ -191,7 +199,10 @@ svg text { font-size: 17px; font-weight: 600; fill: var(--ink); }
 
 .stack {
   margin: 8px 0 0;
-  font-size: 14px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
   color: var(--muted);
 }
 
@@ -207,7 +218,7 @@ svg text { font-size: 17px; font-weight: 600; fill: var(--ink); }
   grid-template-columns: repeat(4, 1fr);
   gap: 20px 28px;
 }
-.impact strong { display: block; font-size: 22px; line-height: 1.3; font-weight: 600; color: var(--accent); }
+.impact strong { display: block; font-size: 22px; line-height: 1.3; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--accent); }
 .impact span { display: block; margin-top: 4px; font-size: 15px; }
 
 .employer { margin-top: 18px; padding: 20px 0 6px; border-top: 1px solid var(--rule); }
@@ -242,7 +253,7 @@ svg text { font-size: 17px; font-weight: 600; fill: var(--ink); }
   .bio { flex-wrap: nowrap; }
   .section, .cols { margin-top: 18pt; }
   .job { padding: 6pt 0; break-inside: avoid; }
-  .meta, .stack, .impact span { font-size: 9pt; }
+  .meta, .impact span { font-size: 9pt; }
   .impact { grid-template-columns: repeat(4, 1fr); }
   .impact strong { font-size: 13pt; }
   .cols { grid-template-columns: 1fr 1fr; gap: 18pt 28pt; }
@@ -251,8 +262,8 @@ svg text { font-size: 17px; font-weight: 600; fill: var(--ink); }
   .name { font-size: 22pt; }
   .h2 { font-size: 15pt; }
   .h3, .employer .h3, .org { font-size: 11pt; }
-  .p, .desc { margin-top: 4pt; }
-  .stack { margin-top: 3pt; }
+  .p, .desc { margin-top: 4pt; max-width: none; }
+  .stack { margin-top: 3pt; font-size: 8.5pt; }
   .skill, .li { padding: 3pt 0; break-inside: avoid; }
   h2, .employer { break-after: avoid; }
 }
