@@ -8,4 +8,4 @@ To preview locally: `python3 -m http.server`
 
 The typeface is Schibsted Grotesk, under the SIL Open Font License (`fonts/OFL.txt`).
 
-The home page header colour (`--backdrop`) matches the backdrop in `images/portrait.webp`. If you replace the photo, change both.
+The home page uses `images/shiva-square.jpg` in a circular frame aligned to the top beside the name.

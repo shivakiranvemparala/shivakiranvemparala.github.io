@@ -15,12 +15,13 @@
 <meta property="og:image:alt" content="Shiva Kiran Vemparala, Technical Lead, Data Platform and Engineering">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#dad3cd">
+<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11151b" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://shivakiranvemparala.github.io/">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="stylesheet.css?v=6">
+<link rel="stylesheet" href="stylesheet.css?v=7">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,94 +38,141 @@
 }
 </script>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="hero">
-<div class="wrap">
-<div class="intro">
-<h1>Shiva Kiran Vemparala</h1>
-<p class="lead">I'm Technical Lead, Data Platform and Engineering, at Carsales, with over a decade in data engineering and integration.</p>
-<p>My focus is on understanding requirements, supporting the team and improving delivery through sound engineering practices, automation and AI.</p>
-<p class="links"><a rel="me" href="https://www.linkedin.com/in/shiva-kiran-vemparala-2848577b/">LinkedIn</a> <a rel="me" href="https://github.com/shivakiranvemparala">GitHub</a></p>
-</div>
-<div class="portrait"><img src="images/portrait.webp" alt="Shiva Kiran Vemparala, smiling, in clear-framed glasses and a white T-shirt" width="600" height="600"></div>
-</div>
+
+<header class="profile-header">
+  <div class="wrap">
+    <div class="identity">
+      <div class="identity-text">
+        <h1>Shiva Kiran Vemparala</h1>
+        <p class="role">Technical Lead, Data Platform and Engineering, at Carsales</p>
+        <nav class="links" aria-label="Profile links">
+          <a id="link-linkedin" rel="me" href="https://www.linkedin.com/in/shiva-kiran-vemparala-2848577b/">LinkedIn<span class="arrow-ext" aria-hidden="true">↗</span></a>
+          <a id="link-github" rel="me" href="https://github.com/shivakiranvemparala">GitHub<span class="arrow-ext" aria-hidden="true">↗</span></a>
+          <a id="link-work-history" href="history.html">Full work history<span class="arrow" aria-hidden="true">→</span></a>
+        </nav>
+      </div>
+      <div class="portrait">
+        <img src="images/shiva-square.jpg" alt="Shiva Kiran Vemparala, smiling, in clear-framed glasses and a white T-shirt" width="600" height="600">
+      </div>
+    </div>
+    <p class="summary">I have over a decade in data engineering and integration. My focus is on understanding requirements, supporting the team and improving delivery through sound engineering practices, automation and AI.</p>
+  </div>
 </header>
 
-<main id="main" class="wrap">
-<section id="work">
-<h2>Work</h2>
-<div class="row job"><p class="when">2026 to present</p>
-<div class="what"><h3>Carsales</h3>
-<p>Technical Lead, Data Platform and Engineering.</p>
-</div>
-</div>
-<div class="row employer"><p class="when">2017 to 2026</p>
-<div class="what"><h3>Cognizant Servian</h3>
-<p>Consultant to Consulting Manager. Clients are described by industry.</p>
-</div>
-</div>
-<div class="row job"><p class="when">2025 to 2026</p>
-<div class="what"><h4>Integration for a major retailer</h4>
-<p>We cut delivery time per tested interface from 12 weeks to 3, and took 15 Kafka-based services and interfaces to production.</p>
-</div>
-</div>
-<div class="row job"><p class="when">2025 to 2026</p>
-<div class="what"><h4>Workforce management for the same retailer</h4>
-<p>I led integration engineering with six enterprise platform teams, for a business with 800+ stores and 100k+ team members.</p>
-</div>
-</div>
-<div class="row job"><p class="when">2024 to 2025</p>
-<div class="what"><h4>Data platform for a healthcare provider</h4>
-<p>I led a team of three to build a centralised Microsoft Fabric platform.</p>
-</div>
-</div>
-<div class="row job"><p class="when">2024</p>
-<div class="what"><h4>Research search engine for a university</h4>
-<p>I took it from proof of concept to production readiness. DevOps improvements cut cloud costs by 40%.</p>
-</div>
-</div>
-<div class="row job"><p class="when">2022 to 2024</p>
-<div class="what"><h4>Supply chain hub for a major retail chain</h4>
-<p>I led five engineers building a hub that connects 25 applications.</p>
-</div>
-</div>
-<div class="row job"><p class="when">2019 to 2021</p>
-<div class="what"><h4>Point-of-sale migration for a cosmetics chain</h4>
-<p>I led the data migration to the new system, with 100% data accuracy.</p>
-</div>
-</div>
-<div class="row employer"><p class="when">2014 to 2017</p>
-<div class="what"><h3>Infosys</h3>
-<p>Software Engineer.</p>
-</div>
-</div>
-<div class="row more"><div class="what"><p><a href="history.html">Read the full work history</a></p>
-</div>
-</div>
-</section>
-<section id="skills">
-<h2>Skills</h2>
-<dl>
-<div class="row"><dt>Languages</dt><dd>Python, SQL, TypeScript, Java, JavaScript</dd></div>
-<div class="row"><dt>Platforms</dt><dd>Azure, AWS, Databricks, Microsoft Fabric, Google BigQuery</dd></div>
-<div class="row"><dt>Integration</dt><dd>Apache Kafka, NestJS, REST APIs, OpenAPI, GraphQL, Azure Event Hubs</dd></div>
-<div class="row"><dt>Delivery</dt><dd>Terraform, Kubernetes, Docker, Azure DevOps, CI/CD</dd></div>
-<div class="row"><dt>AI</dt><dd>GitHub Copilot, custom agents for implementation and adversarial code review</dd></div>
-</dl>
-</section>
-<section id="education">
-<h2>Education and awards</h2>
-<dl>
-<div class="row"><dt>Degree</dt><dd>Bachelor of Engineering, Osmania University, Hyderabad, 2010 to 2014</dd></div>
-<div class="row" id="certifications"><dt>Certification</dt><dd>Microsoft Certified: Azure Fundamentals</dd></div>
-<div class="row"><dt>Awards</dt><dd>First prize, AWS Hackathon, 2021. Second prize, AWS Hackathon, 2019.</dd></div>
-<div class="row"><dt>Toastmasters</dt><dd>Presentation Mastery pathway, completed 2025</dd></div>
-</dl>
-</section>
+<main id="main" class="wrap profile-main">
+  <section id="work">
+    <div class="section-head">
+      <h2>Work</h2>
+    </div>
+
+    <div class="row entry">
+      <p class="when">2026–present</p>
+      <div class="what">
+        <h3>Carsales</h3>
+        <p class="employer-meta">Technical Lead, Data Platform and Engineering.</p>
+      </div>
+    </div>
+
+    <div class="row entry">
+      <p class="when">2017–2026</p>
+      <div class="what">
+        <h3>Cognizant Servian</h3>
+        <p class="employer-meta">Consultant to Consulting Manager. Clients are described by industry.</p>
+        <ul class="highlights">
+          <li>
+            <div class="highlight-head">
+              <h4>Integration for a major retailer</h4>
+              <span class="highlight-year">2025–2026</span>
+            </div>
+            <p>We cut delivery time per tested interface from 12 weeks to 3, and took 15 Kafka-based services and interfaces to production.</p>
+          </li>
+          <li>
+            <div class="highlight-head">
+              <h4>Workforce management for the same retailer</h4>
+              <span class="highlight-year">2025–2026</span>
+            </div>
+            <p>I led integration engineering with six enterprise platform teams, for a business with 800+ stores and 100k+ team members.</p>
+          </li>
+          <li>
+            <div class="highlight-head">
+              <h4>Data platform for a healthcare provider</h4>
+              <span class="highlight-year">2024–2025</span>
+            </div>
+            <p>I led a team of three to build a centralised Microsoft Fabric platform.</p>
+          </li>
+          <li>
+            <div class="highlight-head">
+              <h4>Research search engine for a university</h4>
+              <span class="highlight-year">2024</span>
+            </div>
+            <p>I took it from proof of concept to production readiness. DevOps improvements cut cloud costs by 40%.</p>
+          </li>
+          <li>
+            <div class="highlight-head">
+              <h4>Supply chain hub for a major retail chain</h4>
+              <span class="highlight-year">2022–2024</span>
+            </div>
+            <p>I led five engineers building a hub that connects 25 applications.</p>
+          </li>
+          <li>
+            <div class="highlight-head">
+              <h4>Point-of-sale migration for a cosmetics chain</h4>
+              <span class="highlight-year">2019–2021</span>
+            </div>
+            <p>I led the data migration to the new system, with 100% data accuracy.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row entry">
+      <p class="when">2014–2017</p>
+      <div class="what">
+        <h3>Infosys</h3>
+        <p class="employer-meta">Software Engineer.</p>
+      </div>
+    </div>
+
+    <div class="row more">
+      <div class="what">
+        <a id="more-history-link" class="more-link" href="history.html">Read the full work history<span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head">
+      <h2>Skills</h2>
+    </div>
+    <dl>
+      <div class="row"><dt>Languages</dt><dd>Python, SQL, TypeScript, Java, JavaScript</dd></div>
+      <div class="row"><dt>Platforms</dt><dd>Azure, AWS, Databricks, Microsoft Fabric, Google BigQuery</dd></div>
+      <div class="row"><dt>Integration</dt><dd>Apache Kafka, NestJS, REST APIs, OpenAPI, GraphQL, Azure Event Hubs</dd></div>
+      <div class="row"><dt>Delivery</dt><dd>Terraform, Kubernetes, Docker, Azure DevOps, CI/CD</dd></div>
+      <div class="row"><dt>AI</dt><dd>GitHub Copilot, custom agents for implementation and adversarial code review</dd></div>
+    </dl>
+  </section>
+
+  <section id="education">
+    <div class="section-head">
+      <h2>Education and awards</h2>
+    </div>
+    <dl>
+      <div class="row"><dt>Degree</dt><dd>Bachelor of Engineering, Osmania University, Hyderabad, 2010–2014</dd></div>
+      <div class="row" id="certifications"><dt>Certification</dt><dd>Microsoft Certified: Azure Fundamentals</dd></div>
+      <div class="row"><dt>Awards</dt><dd>First prize, AWS Hackathon, 2021. Second prize, AWS Hackathon, 2019.</dd></div>
+      <div class="row"><dt>Toastmasters</dt><dd>Presentation Mastery pathway, completed 2025</dd></div>
+    </dl>
+  </section>
 </main>
-<footer class="wrap">
-<p>Melbourne, VIC. Last updated December 2026.</p>
+
+<footer class="wrap site-footer">
+  <p>Melbourne, VIC · Last updated December 2026.</p>
+  <div class="footer-links">
+    <a id="footer-top" href="#top">Back to top</a>
+  </div>
 </footer>
 </body>
 </html>
